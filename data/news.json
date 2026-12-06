@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T23:34:15.608966+00:00",
+  "generated": "2026-12-06T04:41:04.285682+00:00",
   "count": 120,
   "articles": [
     {
@@ -1397,21 +1397,6 @@
       "weight": 3
     },
     {
-      "id": "d1cb05298078",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "source": "OpenAI",
-      "published": "2026-11-06T00:00:00+00:00",
-      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "phases": [
-        "p1",
-        "p3",
-        "p4"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "aab698177d58",
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -1557,19 +1542,6 @@
       "weight": 2
     },
     {
-      "id": "429ba6fb7b88",
-      "title": "The Sequence Opinion - Issue #985: Do Agents Need a New Operating System?",
-      "url": "https://thesequence.substack.com/p/the-sequence-opinion-issue-985-do",
-      "source": "TheSequence",
-      "published": "2026-12-03T12:01:40+00:00",
-      "summary": "A $4 billion quant fund's founder is about to ship a kernel for AI agents. He has the problem right. The open question is which floor of the building the answer lives on.",
-      "phases": [
-        "p3"
-      ],
-      "category": "community",
-      "weight": 2
-    },
-    {
       "id": "0ac63e0ae002",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -1635,23 +1607,6 @@
         "p5"
       ],
       "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "487846363486",
-      "title": "The Sequence Learning Loop - Issue #984: Last Week in AI: The AI Would Like Another Pass",
-      "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-ec6",
-      "source": "TheSequence",
-      "published": "2026-12-02T12:02:20+00:00",
-      "summary": "GLM-5.4, Shirudo, and DeepMind&#8217;s quantum research show how much depends on what happens after the first attempt.",
-      "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
-      ],
-      "category": "research",
       "weight": 2
     },
     {
@@ -1723,12 +1678,43 @@
       "weight": 2
     },
     {
-      "id": "14623ef6274d",
-      "title": "The Sequence Knowledge - Issue #983: Learning RSI: The State and Future of Recursive Self Improvement",
-      "url": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-983",
-      "source": "TheSequence",
-      "published": "2026-12-01T12:00:34+00:00",
-      "summary": "What AI can improve today and what would make those gains compound",
+      "id": "192e97361d7c",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "HuggingFace",
+      "published": "2026-11-30T22:15:02+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "tools",
+      "weight": 2
+    },
+    {
+      "id": "25f144e0fb24",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "HuggingFace",
+      "published": "2026-11-30T15:10:01+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "22d6234e35c9",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "HuggingFace",
+      "published": "2026-11-30T13:56:10+00:00",
+      "summary": "",
       "phases": [
         "p1",
         "p2",
@@ -1737,6 +1723,23 @@
         "p5"
       ],
       "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "9534e71a5006",
+      "title": "Import AI 483: Google\u2019s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "source": "Import AI",
+      "published": "2026-11-30T13:31:36+00:00",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:\u2026Once AI systems are generally good at robots, the singu",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "research",
       "weight": 2
     }
   ]
