@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-07T17:46:31.239313+00:00",
+  "generated": "2026-12-08T05:51:59.444793+00:00",
   "count": 120,
   "articles": [
+    {
+      "id": "973675289a8d",
+      "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "published": "2026-12-07T18:00:00+00:00",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "phases": [
+        "p4"
+      ],
+      "category": "tools",
+      "weight": 3
+    },
     {
       "id": "870ba9272c2f",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -367,16 +380,20 @@
       "weight": 3
     },
     {
-      "id": "b13885c65c3d",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "6e7f073ccc2e",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": "",
+      "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "phases": [
-        "p3"
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
       ],
-      "category": "models",
+      "category": "research",
       "weight": 3
     },
     {
@@ -394,20 +411,16 @@
       "weight": 3
     },
     {
-      "id": "6e7f073ccc2e",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "b13885c65c3d",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
+        "p3"
       ],
-      "category": "research",
+      "category": "models",
       "weight": 3
     },
     {
@@ -567,12 +580,26 @@
       "weight": 3
     },
     {
-      "id": "6ed6090c0942",
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "id": "556aee5cf74a",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "source": "OpenAI",
       "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "phases": [
+        "p4",
+        "p5"
+      ],
+      "category": "industry",
+      "weight": 3
+    },
+    {
+      "id": "787cd7543718",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "source": "OpenAI",
+      "published": "2026-11-19T00:00:00+00:00",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "phases": [
         "p3"
       ],
@@ -597,30 +624,16 @@
       "weight": 3
     },
     {
-      "id": "787cd7543718",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "id": "6ed6090c0942",
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "source": "OpenAI",
       "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "phases": [
         "p3"
       ],
       "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "556aee5cf74a",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "phases": [
-        "p4",
-        "p5"
-      ],
-      "category": "industry",
       "weight": 3
     },
     {
@@ -651,6 +664,19 @@
       "weight": 3
     },
     {
+      "id": "c4029f8d3d08",
+      "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "source": "OpenAI",
+      "published": "2026-11-18T08:00:00+00:00",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
       "id": "32f46a407aa3",
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
@@ -662,19 +688,6 @@
         "p3"
       ],
       "category": "research",
-      "weight": 3
-    },
-    {
-      "id": "c4029f8d3d08",
-      "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "source": "OpenAI",
-      "published": "2026-11-18T08:00:00+00:00",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
       "weight": 3
     },
     {
@@ -788,6 +801,19 @@
       "weight": 3
     },
     {
+      "id": "fa0dad41f938",
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "source": "OpenAI",
+      "published": "2026-11-17T00:00:00+00:00",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "phases": [
+        "p1"
+      ],
+      "category": "industry",
+      "weight": 3
+    },
+    {
       "id": "f2812a4ba9a1",
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2",
@@ -799,19 +825,6 @@
         "p4"
       ],
       "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "fa0dad41f938",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "source": "OpenAI",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "phases": [
-        "p1"
-      ],
-      "category": "industry",
       "weight": 3
     },
     {
@@ -917,19 +930,6 @@
       "weight": 3
     },
     {
-      "id": "725ebed57025",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source": "OpenAI",
-      "published": "2026-11-16T06:00:00+00:00",
-      "summary": "",
-      "phases": [
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "350189c72083",
       "title": "More ways to move care forward with ChatGPT for Healthcare",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
@@ -938,6 +938,19 @@
       "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
       "phases": [
         "p1",
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "725ebed57025",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "source": "OpenAI",
+      "published": "2026-11-16T06:00:00+00:00",
+      "summary": "",
+      "phases": [
         "p3"
       ],
       "category": "models",
@@ -1384,50 +1397,11 @@
       "weight": 3
     },
     {
-      "id": "2290cf5711e5",
-      "title": "Import AI 484: Semi-autonomous AI research; Google\u2019s cell LLM; and a love letter for an AI",
-      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "source": "Import AI",
-      "published": "2026-12-07T14:02:45+00:00",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple \u2018tea parties\u2019 at ",
-      "phases": [
-        "p1"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "ed33ec441b90",
-      "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-07T13:10:00+00:00",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist,",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "df339cd043c3",
-      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-07T11:21:08+00:00",
-      "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development ",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
       "id": "0a70beeae70f",
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
       "url": "https://arxiv.org/abs/2612.06323",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revisi",
       "phases": [
         "p1",
@@ -1442,7 +1416,7 @@
       "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
       "url": "https://arxiv.org/abs/2612.06327",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on wh",
       "phases": [
         "p1"
@@ -1455,7 +1429,7 @@
       "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
       "url": "https://arxiv.org/abs/2612.06334",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe",
       "phases": [
         "p3",
@@ -1470,7 +1444,7 @@
       "title": "OwnPI: Your Own Principal Investigator",
       "url": "https://arxiv.org/abs/2612.06341",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-e",
       "phases": [
         "p3"
@@ -1483,7 +1457,7 @@
       "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
       "url": "https://arxiv.org/abs/2612.06345",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined ",
       "phases": [
         "p1",
@@ -1500,7 +1474,7 @@
       "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
       "url": "https://arxiv.org/abs/2612.06351",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a targe",
       "phases": [
         "p1",
@@ -1516,7 +1490,7 @@
       "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
       "url": "https://arxiv.org/abs/2612.06375",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods oft",
       "phases": [
         "p1",
@@ -1530,7 +1504,7 @@
       "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
       "url": "https://arxiv.org/abs/2612.06379",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior spe",
       "phases": [
         "p1",
@@ -1547,7 +1521,7 @@
       "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
       "url": "https://arxiv.org/abs/2612.06384",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deploy",
       "phases": [
         "p1"
@@ -1560,7 +1534,7 @@
       "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
       "url": "https://arxiv.org/abs/2612.06385",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising de",
       "phases": [
         "p1",
@@ -1574,7 +1548,7 @@
       "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
       "url": "https://arxiv.org/abs/2612.06387",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more dom",
       "phases": [
         "p1",
@@ -1588,7 +1562,7 @@
       "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
       "url": "https://arxiv.org/abs/2612.06435",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and to",
       "phases": [
         "p1",
@@ -1602,7 +1576,7 @@
       "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
       "url": "https://arxiv.org/abs/2612.06477",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik'",
       "phases": [
         "p1",
@@ -1619,7 +1593,7 @@
       "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
       "url": "https://arxiv.org/abs/2612.06494",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarat",
       "phases": [
         "p1",
@@ -1634,7 +1608,7 @@
       "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
       "url": "https://arxiv.org/abs/2612.06496",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported num",
       "phases": [
         "p1",
@@ -1649,7 +1623,7 @@
       "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
       "url": "https://arxiv.org/abs/2612.06546",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistencies can mislead humans or weak",
       "phases": [
         "p1",
@@ -1663,7 +1637,7 @@
       "title": "Foundation Modeling for Payment Intelligence",
       "url": "https://arxiv.org/abs/2612.06555",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction",
       "phases": [
         "p1"
@@ -1676,7 +1650,7 @@
       "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
       "url": "https://arxiv.org/abs/2612.06564",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06564v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network th",
       "phases": [
         "p1",
@@ -1690,11 +1664,38 @@
       "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
       "url": "https://arxiv.org/abs/2612.06650",
       "source": "ArXiv cs.AI",
-      "published": "2026-12-07T00:00:00-05:00",
+      "published": "2026-12-08T00:00:00-05:00",
       "summary": "arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to i",
       "phases": [
         "p1",
         "p5"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "77453679dab6",
+      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+      "url": "https://arxiv.org/abs/2612.06667",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-08T00:00:00-05:00",
+      "summary": "arXiv:2612.06667v1 Announce Type: new Abstract: Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an endpoint: it may serve the advertised version or silently substitute a cheaper one.",
+      "phases": [
+        "p1",
+        "p5"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "5cc39c011494",
+      "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+      "url": "https://arxiv.org/abs/2612.06694",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-08T00:00:00-05:00",
+      "summary": "arXiv:2612.06694v1 Announce Type: new Abstract: Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Inspired by lessons from natural language, we show that post-training with self-correction and R",
+      "phases": [
+        "p1"
       ],
       "category": "research",
       "weight": 2
