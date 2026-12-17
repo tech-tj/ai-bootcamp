@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:30:47.405269+00:00",
+  "generated": "2026-12-17T03:47:09.488677+00:00",
   "count": 120,
   "articles": [
     {
@@ -1257,46 +1257,6 @@
       "weight": 3
     },
     {
-      "id": "3dacc3cb13a7",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "source": "OpenAI",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "f2812a4ba9a1",
-      "title": "Astra for Law leads in legal intelligence",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "source": "OpenAI",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "phases": [
-        "p1",
-        "p4"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "fa0dad41f938",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "source": "OpenAI",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "phases": [
-        "p1"
-      ],
-      "category": "industry",
-      "weight": 3
-    },
-    {
       "id": "a82216f2f3c1",
       "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
       "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
@@ -1733,6 +1693,49 @@
         "p1"
       ],
       "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "e0290f5d4b97",
+      "title": "MANTA: Medical Answers, Natively from Text And images",
+      "url": "https://arxiv.org/abs/2612.23439",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-16T00:00:00-05:00",
+      "summary": "arXiv:2612.23439v1 Announce Type: new Abstract: Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such questions in free text that mu",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "d1b1213c1369",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.23467",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-16T00:00:00-05:00",
+      "summary": "arXiv:2612.23467v1 Announce Type: new Abstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or ab",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "99673eca97ea",
+      "title": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
+      "url": "https://arxiv.org/abs/2612.23494",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-16T00:00:00-05:00",
+      "summary": "arXiv:2612.23494v1 Announce Type: new Abstract: Accurate glucose estimation from wearable physiological signals remains challenging, particularly in underrepresented glycemic ranges. Conventional feature-selection methods primarily optimize aggregate predictive performance, poten",
+      "phases": [
+        "p1"
+      ],
+      "category": "research",
       "weight": 2
     }
   ]
