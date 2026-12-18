@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-18T11:43:27.115687+00:00",
+  "generated": "2026-12-18T17:01:21.261984+00:00",
   "count": 120,
   "articles": [
+    {
+      "id": "e451cf926491",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
     {
       "id": "74d9d3042ad3",
       "title": "Global post-election report",
@@ -121,6 +134,19 @@
       "weight": 3
     },
     {
+      "id": "d270f1b1fec6",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
       "id": "37f7608a38e3",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -133,19 +159,6 @@
         "p3",
         "p4",
         "p5"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "d270f1b1fec6",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "phases": [
-        "p1"
       ],
       "category": "models",
       "weight": 3
@@ -953,20 +966,6 @@
       "weight": 3
     },
     {
-      "id": "57c260d39b61",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "b13885c65c3d",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
@@ -994,6 +993,20 @@
         "p5"
       ],
       "category": "research",
+      "weight": 3
+    },
+    {
+      "id": "57c260d39b61",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "models",
       "weight": 3
     },
     {
@@ -1107,28 +1120,18 @@
       "weight": 3
     },
     {
-      "id": "556aee5cf74a",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "id": "2e76d5b4b679",
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "source": "OpenAI",
       "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "phases": [
+        "p1",
+        "p2",
+        "p3",
         "p4",
         "p5"
-      ],
-      "category": "industry",
-      "weight": 3
-    },
-    {
-      "id": "787cd7543718",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "phases": [
-        "p3"
       ],
       "category": "models",
       "weight": 3
@@ -1147,12 +1150,39 @@
       "weight": 3
     },
     {
-      "id": "2e76d5b4b679",
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "id": "787cd7543718",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
       "source": "OpenAI",
       "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "phases": [
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "556aee5cf74a",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "source": "OpenAI",
+      "published": "2026-11-19T00:00:00+00:00",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "phases": [
+        "p4",
+        "p5"
+      ],
+      "category": "industry",
+      "weight": 3
+    },
+    {
+      "id": "746b6662d6b8",
+      "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-18T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged char",
       "phases": [
         "p1",
         "p2",
@@ -1161,7 +1191,7 @@
         "p5"
       ],
       "category": "models",
-      "weight": 3
+      "weight": 2
     },
     {
       "id": "b30a1dcf6f44",
@@ -1186,7 +1216,7 @@
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "source": "MIT Tech Review",
       "published": "2026-12-18T10:00:00+00:00",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to An",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources t",
       "phases": [
         "p1",
         "p2",
@@ -1691,32 +1721,6 @@
         "p3"
       ],
       "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "c3a934c45263",
-      "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
-      "url": "https://arxiv.org/abs/2612.28144",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28144v1 Announce Type: new Abstract: Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete functio",
-      "phases": [
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "13e3b5d281c2",
-      "title": "WeLA: Everything as Evidence for Local Personal Agents",
-      "url": "https://arxiv.org/abs/2612.28175",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28175v1 Announce Type: new Abstract: Long-term personal data offers rich opportunities for personalized assistance, yet trustworthy local analysis remains difficult: relevant evidence is scattered across heterogeneous sources and timelines, while on-device agents opera",
-      "phases": [
-        "p3"
-      ],
-      "category": "research",
       "weight": 2
     }
   ]
