@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-18T17:01:21.261984+00:00",
+  "generated": "2026-12-18T21:23:47.106500+00:00",
   "count": 120,
   "articles": [
+    {
+      "id": "03c64c58fb9b",
+      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "phases": [
+        "p3"
+      ],
+      "category": "research",
+      "weight": 3
+    },
+    {
+      "id": "eb26097c6113",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "research",
+      "weight": 3
+    },
+    {
+      "id": "f001ab0ca8b9",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
     {
       "id": "e451cf926491",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -9,6 +49,19 @@
       "source": "OpenAI",
       "published": "2026-12-18T08:00:00+00:00",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "ec98f1bb126a",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "phases": [
         "p1"
       ],
@@ -734,19 +787,6 @@
       "weight": 3
     },
     {
-      "id": "fb911acb13b7",
-      "title": "3 Gemini holiday trends \u2014 and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps \u2014 plus prompts to try.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "76e8e51788c3",
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
@@ -979,6 +1019,20 @@
       "weight": 3
     },
     {
+      "id": "57c260d39b61",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
       "id": "6e7f073ccc2e",
       "title": "How Intentful uses dots to make more time for growth",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
@@ -993,20 +1047,6 @@
         "p5"
       ],
       "category": "research",
-      "weight": 3
-    },
-    {
-      "id": "57c260d39b61",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
       "weight": 3
     },
     {
@@ -1120,6 +1160,20 @@
       "weight": 3
     },
     {
+      "id": "556aee5cf74a",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "source": "OpenAI",
+      "published": "2026-11-19T00:00:00+00:00",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "phases": [
+        "p4",
+        "p5"
+      ],
+      "category": "industry",
+      "weight": 3
+    },
+    {
       "id": "2e76d5b4b679",
       "title": "Get started with Daybreak Blue",
       "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
@@ -1160,20 +1214,6 @@
         "p3"
       ],
       "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "556aee5cf74a",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "phases": [
-        "p4",
-        "p5"
-      ],
-      "category": "industry",
       "weight": 3
     },
     {
@@ -1676,49 +1716,6 @@
       "summary": "arXiv:2612.28082v1 Announce Type: new Abstract: Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable computation across these iterations is",
       "phases": [
         "p1"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "bfedb30718c1",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "url": "https://arxiv.org/abs/2612.28106",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finan",
-      "phases": [
-        "p1",
-        "p4"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "59f4e6614139",
-      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
-      "url": "https://arxiv.org/abs/2612.28115",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28115v1 Announce Type: new Abstract: Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending the history cannot lower a stored item's score unless its recor",
-      "phases": [
-        "p2",
-        "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "7b5101b66466",
-      "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
-      "url": "https://arxiv.org/abs/2612.28117",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28117v1 Announce Type: new Abstract: Despite significant advances in reasoning capabilities, large language models (LLMs) still struggle to reason over heterogeneous multi-source telemetry streams and integrate diagnostic evidence across long temporal horizons in root ",
-      "phases": [
-        "p1",
-        "p3"
       ],
       "category": "models",
       "weight": 2
