@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:57:07.053748+00:00",
+  "generated": "2026-12-19T11:10:52.073596+00:00",
   "count": 120,
   "articles": [
     {
@@ -1186,20 +1186,6 @@
       "weight": 3
     },
     {
-      "id": "6ea811258a46",
-      "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "source": "OpenAI",
-      "published": "2026-11-19T08:00:00+00:00",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "746b6662d6b8",
       "title": "The Download: Changing Hollywood\u2019s longevity narrative",
       "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
@@ -1264,29 +1250,26 @@
       "weight": 2
     },
     {
-      "id": "553c04b3464f",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed dupli",
+      "id": "bd02d047a250",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "HuggingFace",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "",
       "phases": [
-        "p1",
-        "p2",
         "p3",
-        "p4",
         "p5"
       ],
-      "category": "research",
+      "category": "models",
       "weight": 2
     },
     {
-      "id": "d4897b28179a",
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from st",
+      "id": "ee648e07b25f",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "HuggingFace",
+      "published": "2026-12-17T19:24:18+00:00",
+      "summary": "",
       "phases": [
         "p1",
         "p5"
@@ -1295,54 +1278,12 @@
       "weight": 2
     },
     {
-      "id": "a22fbbb6614f",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specifie",
-      "phases": [
-        "p3",
-        "p5"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "e3ea23577fc7",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and ",
-      "phases": [
-        "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "c3e2da44049c",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "c27fbc1f4b3d",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by s",
+      "id": "661040b54909",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T18:30:17+00:00",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers lik",
       "phases": [
         "p1",
         "p2",
@@ -1354,52 +1295,12 @@
       "weight": 2
     },
     {
-      "id": "1088c33c1c76",
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "url": "https://arxiv.org/abs/2612.27533",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without",
-      "phases": [
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "19ad443d1f52",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on releva",
-      "phases": [
-        "p3"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "4574874161ec",
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "url": "https://arxiv.org/abs/2612.27557",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algori",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "74132d05f39c",
-      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "url": "https://arxiv.org/abs/2612.27575",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has historically relied. We argue that ",
+      "id": "5482f6c50272",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "HuggingFace",
+      "published": "2026-12-17T17:52:43+00:00",
+      "summary": "",
       "phases": [
         "p1",
         "p2",
@@ -1407,100 +1308,16 @@
         "p4",
         "p5"
       ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "ba72a5c00a4d",
-      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "url": "https://arxiv.org/abs/2612.27611",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low",
-      "phases": [
-        "p1",
-        "p3",
-        "p4"
-      ],
       "category": "models",
       "weight": 2
     },
     {
-      "id": "490e2941684a",
-      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-      "url": "https://arxiv.org/abs/2612.27619",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-b",
-      "phases": [
-        "p4"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "f021f8162750",
-      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-      "url": "https://arxiv.org/abs/2612.27668",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27668v1 Announce Type: new Abstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven met",
-      "phases": [
-        "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "2872f4189197",
-      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-      "url": "https://arxiv.org/abs/2612.27692",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27692v1 Announce Type: new Abstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agent",
-      "phases": [
-        "p1",
-        "p3",
-        "p4"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "8bc887943881",
-      "title": "Inference Scaling",
-      "url": "https://arxiv.org/abs/2612.27736",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27736v1 Announce Type: new Abstract: Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response",
-      "phases": [
-        "p1"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "965583f4e0e1",
-      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-      "url": "https://arxiv.org/abs/2612.27764",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27764v1 Announce Type: new Abstract: Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into i",
-      "phases": [
-        "p3",
-        "p5"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "61451ea107af",
-      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
-      "url": "https://arxiv.org/abs/2612.27786",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27786v1 Announce Type: new Abstract: Floor-plan generation in architecture has focused largely on single-storey houses and apartments. Language-driven generators built for robot navigation have extended it to multi-storey public buildings, yet a route a robot can trave",
+      "id": "97218ef6a88b",
+      "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cybe",
       "phases": [
         "p1",
         "p2",
@@ -1508,195 +1325,144 @@
         "p4",
         "p5"
       ],
-      "category": "research",
+      "category": "tools",
       "weight": 2
     },
     {
-      "id": "45b63f75e9aa",
-      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-      "url": "https://arxiv.org/abs/2612.27839",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27839v1 Announce Type: new Abstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant an",
+      "id": "f1164db38a17",
+      "title": "Why is the world so worried about China\u2019s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T11:00:00+00:00",
+      "summary": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That\u2019s right, the international political order hinges in part on lantha",
       "phases": [
         "p1",
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "a27b5cb23fa5",
-      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
-      "url": "https://arxiv.org/abs/2612.27871",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27871v1 Announce Type: new Abstract: Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states. This raises a fundamental question for policy distillat",
-      "phases": [
+        "p2",
+        "p3",
         "p4",
         "p5"
       ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "07d248aa62a5",
-      "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.27884",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27884v1 Announce Type: new Abstract: Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-lev",
-      "phases": [
-        "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "f637a25855a1",
-      "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
-      "url": "https://arxiv.org/abs/2612.27911",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27911v1 Announce Type: new Abstract: Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI ",
-      "phases": [
-        "p4"
-      ],
       "category": "models",
       "weight": 2
     },
     {
-      "id": "8c15013e9094",
-      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
-      "url": "https://arxiv.org/abs/2612.27944",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27944v1 Announce Type: new Abstract: Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a place shown in a photo. However",
-      "phases": [
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "2665c9224b6f",
-      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "url": "https://arxiv.org/abs/2612.27947",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-da",
+      "id": "f72073fbb012",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T09:40:09+00:00",
+      "summary": "It\u2019s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of cou",
       "phases": [
         "p1",
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "b62ebb85fbcd",
-      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "url": "https://arxiv.org/abs/2612.27948",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27948v1 Announce Type: new Abstract: We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself preregistered. Four rules, each from",
-      "phases": [
+        "p2",
         "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "d51c37fcf285",
-      "title": "Forging Obstacles into Reasoning via Guided Exploration",
-      "url": "https://arxiv.org/abs/2612.27975",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27975v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough mathematical progress to identi",
-      "phases": [
-        "p3",
+        "p4",
         "p5"
       ],
-      "category": "research",
+      "category": "tools",
       "weight": 2
     },
     {
-      "id": "1bb1c58c3c3a",
-      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
-      "url": "https://arxiv.org/abs/2612.27983",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running",
+      "id": "02f8206eb573",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "HuggingFace",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
       "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "27f048cd27d4",
-      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
-      "url": "https://arxiv.org/abs/2612.27996",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.27996v1 Announce Type: new Abstract: A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent ",
-      "phases": [
-        "p1",
-        "p3"
+        "p4"
       ],
       "category": "models",
       "weight": 2
     },
     {
-      "id": "5e87c566fa05",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "url": "https://arxiv.org/abs/2612.28044",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28044v1 Announce Type: new Abstract: As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interrupti",
+      "id": "13bea05a421d",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "HuggingFace",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
       "phases": [
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "a82216f2f3c1",
+      "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-16T14:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels a",
+      "phases": [
+        "p1",
+        "p2",
         "p3",
-        "p4"
+        "p4",
+        "p5"
       ],
       "category": "models",
       "weight": 2
     },
     {
-      "id": "6c0967fd5090",
-      "title": "Better Than a Perfect Match? When Soft-DTW Divergences Reward Distortion",
-      "url": "https://arxiv.org/abs/2612.28056",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28056v1 Announce Type: new Abstract: Soft-DTW divergences were introduced to tolerate temporal misalignment while ensuring that exact matches receive the lowest loss. Here, we show that both the ordinary and sharp divergences can instead reward distorted predictions un",
-      "phases": [
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "ab167175df8f",
-      "title": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
-      "url": "https://arxiv.org/abs/2612.28069",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28069v1 Announce Type: new Abstract: In generalized planning, one program generates plans for many instances in a domain. Prior work shows that large language models (LLMs) can synthesize such programs from a few training problems and a hand-written PDDL domain model. ",
+      "id": "3987f4a3c60d",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-16T14:00:00+00:00",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Clo",
       "phases": [
         "p1",
-        "p3"
+        "p2",
+        "p3",
+        "p4",
+        "p5"
       ],
-      "category": "research",
+      "category": "industry",
       "weight": 2
     },
     {
-      "id": "1c9bf217ee5a",
-      "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
-      "url": "https://arxiv.org/abs/2612.28082",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28082v1 Announce Type: new Abstract: Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable computation across these iterations is",
+      "id": "2d1e65c598c2",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-16T13:30:00+00:00",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "0dc695fb327b",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "HuggingFace",
+      "published": "2026-12-16T12:20:44+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "588ba285b0b8",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "HuggingFace",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "",
       "phases": [
         "p1"
       ],
@@ -1704,17 +1470,307 @@
       "weight": 2
     },
     {
-      "id": "bfedb30718c1",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "url": "https://arxiv.org/abs/2612.28106",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-18T00:00:00-05:00",
-      "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finan",
+      "id": "f2cc550cf54d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "HuggingFace",
+      "published": "2026-12-15T15:47:52+00:00",
+      "summary": "",
       "phases": [
         "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "d027c1ff9cab",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "HuggingFace",
+      "published": "2026-12-15T15:13:08+00:00",
+      "summary": "",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "8f57464107e5",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "HuggingFace",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "34fbc57fd9d6",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "HuggingFace",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "2e7622819152",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "HuggingFace",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "831fea8e766d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "HuggingFace",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "97b2d5c69774",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "HuggingFace",
+      "published": "2026-12-10T09:18:08+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "5274b539b7c4",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "HuggingFace",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "d4262722286f",
+      "title": "Accelerating Color\u2019s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "HuggingFace",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "f4636e0c1161",
+      "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "HuggingFace",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "",
+      "phases": [
         "p4"
       ],
       "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "b1716f1253e0",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "HuggingFace",
+      "published": "2026-12-09T19:14:53+00:00",
+      "summary": "",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "0c444d2783b1",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "HuggingFace",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p3",
+        "p4"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "9a0752ca76ac",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "HuggingFace",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "2290cf5711e5",
+      "title": "Import AI 484: Semi-autonomous AI research; Google\u2019s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "published": "2026-12-07T14:02:45+00:00",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple \u2018tea parties\u2019 at ",
+      "phases": [
+        "p1"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "bb5bbcbf9fdc",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "HuggingFace",
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "b41f08f488b6",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "HuggingFace",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "de3271ef6691",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "HuggingFace",
+      "published": "2026-12-02T15:06:47+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "1d81f83e24e1",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "HuggingFace",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "192e97361d7c",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "HuggingFace",
+      "published": "2026-11-30T22:15:02+00:00",
+      "summary": "",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "tools",
       "weight": 2
     }
   ]
