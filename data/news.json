@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:53:13.470701+00:00",
+  "generated": "2026-12-22T04:43:14.448820+00:00",
   "count": 120,
   "articles": [
     {
@@ -48,6 +48,19 @@
       "source": "OpenAI",
       "published": "2026-12-21T05:44:00+00:00",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "868e80f65a3f",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "phases": [
         "p1"
       ],
@@ -121,12 +134,12 @@
       "weight": 3
     },
     {
-      "id": "ec98f1bb126a",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "a196383d758c",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "phases": [
         "p1"
       ],
@@ -147,19 +160,6 @@
       "weight": 3
     },
     {
-      "id": "a196383d758c",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "b7d2f28eb24a",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -169,6 +169,19 @@
       "phases": [
         "p1",
         "p2"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "ec98f1bb126a",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "phases": [
+        "p1"
       ],
       "category": "models",
       "weight": 3
@@ -292,19 +305,6 @@
       "weight": 3
     },
     {
-      "id": "d270f1b1fec6",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "37f7608a38e3",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -317,6 +317,19 @@
         "p3",
         "p4",
         "p5"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "d270f1b1fec6",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "phases": [
+        "p1"
       ],
       "category": "models",
       "weight": 3
@@ -461,23 +474,6 @@
       "weight": 3
     },
     {
-      "id": "7acefc725aae",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "cd69c02bcf74",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -492,6 +488,23 @@
         "p5"
       ],
       "category": "tools",
+      "weight": 3
+    },
+    {
+      "id": "7acefc725aae",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
       "weight": 3
     },
     {
@@ -1111,19 +1124,6 @@
       "weight": 3
     },
     {
-      "id": "b13885c65c3d",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "",
-      "phases": [
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "6e7f073ccc2e",
       "title": "How Intentful uses dots to make more time for growth",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
@@ -1149,6 +1149,19 @@
       "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "phases": [
         "p1",
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "b13885c65c3d",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "",
+      "phases": [
         "p3"
       ],
       "category": "models",
@@ -1191,19 +1204,6 @@
       "phases": [
         "p1",
         "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "d2fc1e262b4c",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "published": "2026-11-22T00:00:00+00:00",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "phases": [
-        "p4"
       ],
       "category": "models",
       "weight": 3
@@ -1267,6 +1267,20 @@
         "p5"
       ],
       "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "cd7463ba8b0e",
+      "title": "The Sequence Chat - Issue 997: Goodfire\u2019s Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment",
+      "url": "https://thesequence.substack.com/p/the-sequence-chat-issue-997-goodfires",
+      "source": "TheSequence",
+      "published": "2026-12-21T12:02:41+00:00",
+      "summary": "Reverse-engineering neural networks, mechanistic shaping, internal safety monitors, and the Human Genome Project for AI.",
+      "phases": [
+        "p1",
+        "p4"
+      ],
+      "category": "tools",
       "weight": 2
     },
     {
@@ -1703,21 +1717,6 @@
         "p5"
       ],
       "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "e964c2fe55df",
-      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
-      "url": "https://arxiv.org/abs/2612.29963",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-21T00:00:00-05:00",
-      "summary": "arXiv:2612.29963v1 Announce Type: new Abstract: Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabi",
-      "phases": [
-        "p1",
-        "p3",
-        "p4"
-      ],
-      "category": "research",
       "weight": 2
     }
   ]
