@@ -1,7 +1,50 @@
 {
-  "generated": "2026-12-22T13:06:39.759768+00:00",
+  "generated": "2026-12-22T22:35:50.374491+00:00",
   "count": 120,
   "articles": [
+    {
+      "id": "84e64b8c45ed",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "41c378d804a4",
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "phases": [
+        "p1",
+        "p4",
+        "p5"
+      ],
+      "category": "research",
+      "weight": 3
+    },
+    {
+      "id": "b1d8e2fc810a",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "phases": [
+        "p1",
+        "p2"
+      ],
+      "category": "models",
+      "weight": 3
+    },
     {
       "id": "0309ae106787",
       "title": "70 of our most helpful tips and prompts of 2026",
@@ -147,12 +190,12 @@
       "weight": 3
     },
     {
-      "id": "6bf880564f56",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "ec98f1bb126a",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "phases": [
         "p1"
       ],
@@ -174,12 +217,12 @@
       "weight": 3
     },
     {
-      "id": "ec98f1bb126a",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "6bf880564f56",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "phases": [
         "p1"
       ],
@@ -305,6 +348,19 @@
       "weight": 3
     },
     {
+      "id": "d270f1b1fec6",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
       "id": "37f7608a38e3",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -317,19 +373,6 @@
         "p3",
         "p4",
         "p5"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "d270f1b1fec6",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "phases": [
-        "p1"
       ],
       "category": "models",
       "weight": 3
@@ -474,23 +517,6 @@
       "weight": 3
     },
     {
-      "id": "cd69c02bcf74",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
-      ],
-      "category": "tools",
-      "weight": 3
-    },
-    {
       "id": "7acefc725aae",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -517,6 +543,23 @@
       "phases": [
         "p1",
         "p3"
+      ],
+      "category": "tools",
+      "weight": 3
+    },
+    {
+      "id": "cd69c02bcf74",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
       ],
       "category": "tools",
       "weight": 3
@@ -1141,6 +1184,19 @@
       "weight": 3
     },
     {
+      "id": "b13885c65c3d",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "",
+      "phases": [
+        "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
       "id": "57c260d39b61",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -1149,19 +1205,6 @@
       "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "phases": [
         "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "b13885c65c3d",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "",
-      "phases": [
         "p3"
       ],
       "category": "models",
@@ -1207,6 +1250,57 @@
       ],
       "category": "models",
       "weight": 3
+    },
+    {
+      "id": "af24c0332846",
+      "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-22T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misf",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "bee654405a56",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "8a6741169450",
+      "title": "MIT Technology Review\u2019s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series",
+      "phases": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "category": "models",
+      "weight": 2
     },
     {
       "id": "9fcd5386513d",
@@ -1630,86 +1724,6 @@
         "p5"
       ],
       "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "58410be53b95",
-      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
-      "url": "https://arxiv.org/abs/2612.31936",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.31936v1 Announce Type: new Abstract: We introduce Skill2Env, a human-aligned and scalable data recipe for modern agentic RL. The path to safe superintelligence requires behavioral alignment with collective human values and expertise. Public Agent Skills provide a promi",
-      "phases": [
-        "p3",
-        "p4"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "fee638c9b803",
-      "title": "Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models",
-      "url": "https://arxiv.org/abs/2612.31962",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.31962v1 Announce Type: new Abstract: Language models can encode where a place lies on the Earth's surface, but geographic representation is not only about the coordinate-based metric space. A city is also nested in a hierarchical platial structure: state/province, coun",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "da6bb70247c6",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "url": "https://arxiv.org/abs/2612.31967",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any singl",
-      "phases": [
-        "p3"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "358ef096bf98",
-      "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
-      "url": "https://arxiv.org/abs/2612.31979",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.31979v1 Announce Type: new Abstract: Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task. Existing m",
-      "phases": [
-        "p1",
-        "p5"
-      ],
-      "category": "research",
-      "weight": 2
-    },
-    {
-      "id": "96c5ff7a7918",
-      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-      "url": "https://arxiv.org/abs/2612.31986",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.31986v1 Announce Type: new Abstract: Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, wh",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 2
-    },
-    {
-      "id": "c239e2ad4fe8",
-      "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
-      "url": "https://arxiv.org/abs/2612.32021",
-      "source": "ArXiv cs.AI",
-      "published": "2026-12-22T00:00:00-05:00",
-      "summary": "arXiv:2612.32021v1 Announce Type: new Abstract: AI-driven protein design increasingly relies on multi-stage workflows in which backbones and sequences pass among generative models, inverse-folding tools, structure predictors, shared infrastructure, and collaborators. These interm",
-      "phases": [
-        "p3"
-      ],
-      "category": "models",
       "weight": 2
     }
   ]
