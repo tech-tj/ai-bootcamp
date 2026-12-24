@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T22:22:39.717162+00:00",
+  "generated": "2026-12-24T03:58:04.948446+00:00",
   "count": 120,
   "articles": [
     {
@@ -17,6 +17,21 @@
         "p5"
       ],
       "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "77d701e99377",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "phases": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "category": "industry",
       "weight": 3
     },
     {
@@ -115,12 +130,12 @@
       "weight": 3
     },
     {
-      "id": "95749477a11e",
-      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "868e80f65a3f",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "phases": [
         "p1"
       ],
@@ -128,12 +143,12 @@
       "weight": 3
     },
     {
-      "id": "868e80f65a3f",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "95749477a11e",
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "phases": [
         "p1"
       ],
@@ -194,12 +209,12 @@
       "weight": 3
     },
     {
-      "id": "a196383d758c",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "6bf880564f56",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "phases": [
         "p1"
       ],
@@ -234,12 +249,12 @@
       "weight": 3
     },
     {
-      "id": "6bf880564f56",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "a196383d758c",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "phases": [
         "p1"
       ],
@@ -534,20 +549,6 @@
       "weight": 3
     },
     {
-      "id": "24823641bb55",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "tools",
-      "weight": 3
-    },
-    {
       "id": "7acefc725aae",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -562,6 +563,20 @@
         "p5"
       ],
       "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "24823641bb55",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "tools",
       "weight": 3
     },
     {
@@ -1068,19 +1083,6 @@
       "weight": 3
     },
     {
-      "id": "a9ce47e4af7f",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "cda41b693589",
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
@@ -1090,6 +1092,19 @@
       "phases": [
         "p1",
         "p3"
+      ],
+      "category": "models",
+      "weight": 3
+    },
+    {
+      "id": "a9ce47e4af7f",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "phases": [
+        "p1"
       ],
       "category": "models",
       "weight": 3
@@ -1184,50 +1199,6 @@
       "weight": 3
     },
     {
-      "id": "57c260d39b61",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "b13885c65c3d",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "",
-      "phases": [
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "6e7f073ccc2e",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
-      ],
-      "category": "research",
-      "weight": 3
-    },
-    {
       "id": "9cd15b369f0d",
       "title": "The problem with crop-based jet fuel",
       "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
@@ -1291,6 +1262,19 @@
         "p3",
         "p4",
         "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "a0b0b1fecf1e",
+      "title": "The Sequence Learning Loop - Issue #999: Inside Skydive, Gemini and Inkling Interaction, Where the World Can Change Halfway Through an Answer",
+      "url": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-1b7",
+      "source": "TheSequence",
+      "published": "2026-12-23T12:02:17+00:00",
+      "summary": "A deep dive into the top AI releases of last week.",
+      "phases": [
+        "p1"
       ],
       "category": "models",
       "weight": 2
@@ -1742,6 +1726,19 @@
         "p3",
         "p4",
         "p5"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "f7478c1a5c11",
+      "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
+      "url": "https://arxiv.org/abs/2612.36090",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00",
+      "summary": "arXiv:2612.36090v1 Announce Type: new Abstract: Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes conversations, and w",
+      "phases": [
+        "p1"
       ],
       "category": "models",
       "weight": 2
