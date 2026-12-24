@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:54:43.361259+00:00",
+  "generated": "2026-12-24T22:17:45.867640+00:00",
   "count": 120,
   "articles": [
     {
@@ -1168,20 +1168,6 @@
       "weight": 3
     },
     {
-      "id": "2fb78c77ddc3",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "published": "2026-11-24T13:00:00+00:00",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "c8385a7f4cc1",
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -1708,6 +1694,21 @@
         "p4"
       ],
       "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "af0ba3c1b659",
+      "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.38480",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-24T00:00:00-05:00",
+      "summary": "arXiv:2612.38480v1 Announce Type: new Abstract: Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps",
+      "phases": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "category": "models",
       "weight": 2
     }
   ]
