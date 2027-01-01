@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T22:55:11.076695+00:00",
+  "generated": "2027-01-01T04:27:25.510237+00:00",
   "count": 120,
   "articles": [
     {
@@ -1058,61 +1058,6 @@
       "weight": 3
     },
     {
-      "id": "395ef68e91e7",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "published": "2026-12-02T01:05:00+00:00",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "industry",
-      "weight": 3
-    },
-    {
-      "id": "681a0ed62878",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "phases": [
-        "p1",
-        "p4"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "cda41b693589",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic\u2019s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "a9ce47e4af7f",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "phases": [
-        "p1"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "729edae9598b",
       "title": "How Copenhagen charts a path forward for clean shipping",
       "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
@@ -1709,6 +1654,61 @@
       "summary": "arXiv:2612.48086v1 Announce Type: new Abstract: Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scient",
       "phases": [
         "p1"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "e422dac38489",
+      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48111",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00",
+      "summary": "arXiv:2612.48111v1 Announce Type: new Abstract: In agentic RL, sampling a tool action does not guarantee it gets appreciable weight in the objective. We audit this gap at three granularities -- the tool-use decision, the plan conditioned on the tool observation, and the instructi",
+      "phases": [
+        "p2",
+        "p3",
+        "p5"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "a0cfcd8bcc8b",
+      "title": "BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO",
+      "url": "https://arxiv.org/abs/2612.48115",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00",
+      "summary": "arXiv:2612.48115v1 Announce Type: new Abstract: Commercial advertising needs many grid layouts for one item while keeping its claims factual. Historical successful ads (hits) offer reusable creative structure -- settings, layouts, narrative choices -- but their product-specific c",
+      "phases": [
+        "p3"
+      ],
+      "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "dacd6b07a1dd",
+      "title": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+      "url": "https://arxiv.org/abs/2612.48121",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00",
+      "summary": "arXiv:2612.48121v1 Announce Type: new Abstract: As small language models (SLMs) are shown to have strong semantic understanding across various tasks, they are increasingly deployed in service scenarios (SLM-as-Service), placing stringent requirements on inference throughput. Howe",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "9321bb042bd0",
+      "title": "From Mixed Readings to Reliable NO2 Estimates: Mechanism-Informed Historical Contribution Modeling for Mobile Sensor Calibration",
+      "url": "https://arxiv.org/abs/2612.48127",
+      "source": "ArXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00",
+      "summary": "arXiv:2612.48127v1 Announce Type: new Abstract: Reliable calibration of low cost sensors mounted on vehicles is essential for road level air quality monitoring. Sensor response lag and vehicle motion can cause current readings to retain information from recent exposures, while re",
+      "phases": [
+        "p5"
       ],
       "category": "models",
       "weight": 2
