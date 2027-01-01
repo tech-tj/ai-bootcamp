@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:06:01.832889+00:00",
+  "generated": "2027-01-01T22:58:24.291307+00:00",
   "count": 120,
   "articles": [
     {
@@ -1014,37 +1014,6 @@
       "weight": 3
     },
     {
-      "id": "676fa2e45a4f",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "phases": [
-        "p1",
-        "p3"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
-      "id": "6238cbd6407e",
-      "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "phases": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5"
-      ],
-      "category": "models",
-      "weight": 3
-    },
-    {
       "id": "c11275159aa2",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "url": "https://arxiv.org/abs/2612.49216",
@@ -1711,6 +1680,33 @@
         "p3"
       ],
       "category": "research",
+      "weight": 2
+    },
+    {
+      "id": "4344f072c925",
+      "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+      "url": "https://arxiv.org/abs/2612.50643",
+      "source": "ArXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00",
+      "summary": "arXiv:2612.50643v1 Announce Type: new Abstract: A thin band of cells can tell us where a tissue section belongs within a stack. Can a general-purpose multimodal language model read clues like this as readily as it reads text? Here, we posed this question to the model across 38 si",
+      "phases": [
+        "p1"
+      ],
+      "category": "models",
+      "weight": 2
+    },
+    {
+      "id": "555a1758dc00",
+      "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.50663",
+      "source": "ArXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00",
+      "summary": "arXiv:2612.50663v1 Announce Type: new Abstract: Reasoning models gain accuracy by generating long chains of thought, but incur substantial inference cost and often continue reasoning after reaching a correct answer. Early stopping aims to remove redundant computation while limiti",
+      "phases": [
+        "p1",
+        "p3"
+      ],
+      "category": "models",
       "weight": 2
     }
   ]
